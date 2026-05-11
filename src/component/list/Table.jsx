@@ -1,5 +1,9 @@
 import styled from "styled-components";
 import timeFormatter from "../../utils/timeFormatter";
+import { useDispatch } from "react-redux";
+import { setPosts } from "../../feature/List";
+import { useRef, useState } from "react";
+
 
 export const Wrapper = styled.div`
 	display: flex;
@@ -178,12 +182,16 @@ export const ButtonWrapper = styled.div`
 function TableComponent({
 	posts = [],
 	onClick,
+	onCheckBoxClick,
 	showMessageBox,
 	editOnClick,
 	showOnClick,
 	closeOnClick,
-	onLongPress,
 }) {
+	const dispatch = useDispatch();
+	const [isSelectedAll, setIsSelectedAll] = useState(false);
+	const ref = useRef(null);
+
 	return (
 		<Wrapper>
 			<StyledTable>
@@ -192,8 +200,13 @@ function TableComponent({
 						<th>
 							<input
 								type="checkbox"
+								ref={ref}
 								onClick={(e) => {
 									e.preventDefault();
+									setIsSelectedAll(!isSelectedAll);
+									
+									const tempPosts = posts.map(post => ({...post, selected : !isSelectedAll}))
+									dispatch(setPosts(tempPosts));
 								}}
 							/>
 						</th>
@@ -209,7 +222,6 @@ function TableComponent({
 						return (
 							<StyledTr
 								key={post.mailUid}
-								{...onLongPress(post.mailUid)}
 								selected={post.selected}
 								onClick={onClick(post.mailUid)}
 							>
@@ -218,6 +230,10 @@ function TableComponent({
 										type="checkbox"
 										value={post.selected}
 										checked={post.selected}
+										onClick={(e) => {
+											e.stopPropagation();
+											onCheckBoxClick(post.mailUid);
+										}}
 									/>
 								</td>
 								<td>{post.mailUid}</td>

@@ -21,28 +21,27 @@ function TableContainer() {
 		);
 	}, [posts, currentPage, postLimit]);
 
-	const onLongPress = useLongPress((event, { context }) => {
-		dispatch(setMailUid(context));
+	const onClick = (mailUid) => () => {
+		dispatch(setMailUid(mailUid));
 		setShowMessageBox(true);
-	});
+	};
 
-	const onClick = useCallback(
-		(uid) => () => {
-			dispatch(
-				setPosts(
-					posts.map((post) =>
-						post.mailUid === uid
-							? {
-									...post,
-									selected: !post.selected,
-							  }
-							: post
-					)
+
+	const onCheckBoxClick = (uid) => {
+		console.log(uid);
+		dispatch(
+			setPosts(
+				posts.map((post) =>
+					post.mailUid === uid
+						? {
+							...post,
+							selected: !post.selected,
+						}
+						: post
 				)
-			);
-		},
-		[dispatch, posts]
-	);
+			)
+		);
+	}
 
 	const editOnClick = useCallback(() => {
 		navigate("/edit");
@@ -61,10 +60,10 @@ function TableContainer() {
 			posts={postInPage}
 			showMessageBox={showMessageBox}
 			onClick={onClick}
+			onCheckBoxClick={onCheckBoxClick}
 			editOnClick={editOnClick}
 			showOnClick={showOnClick}
 			closeOnClick={closeOnClick}
-			onLongPress={onLongPress}
 		/>
 	);
 }
