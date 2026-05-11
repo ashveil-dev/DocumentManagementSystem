@@ -8,11 +8,11 @@ function App() {
 	return (
 		<div>
 			<Routes>
-				<Route path="/" element={<ListPage />} />
-				<Route path="/list" element={<ListPage />} />
-				<Route path="/post" element={<PostPage />} />
-				<Route path="/edit" element={<EditPage />} />
-				<Route path="/show" element={<ShowPage />} />
+				<Route path="/DocumentManagementSystem" element={<ListPage />} />
+				<Route path="/DocumentManagementSystem/list" element={<ListPage />} />
+				<Route path="/DocumentManagementSystem/post" element={<PostPage />} />
+				<Route path="/DocumentManagementSystem/edit" element={<EditPage />} />
+				<Route path="/DocumentManagementSystem/show" element={<ShowPage />} />
 			</Routes>
 		</div>
 	);
