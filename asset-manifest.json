@@ -1,22 +1,22 @@
 {
   "files": {
-    "main.css": "/static/css/main.891eafcf.css",
-    "main.js": "/static/js/main.8ac14aed.js",
-    "static/media/NotoSansKR-Bold.ttf": "/static/media/NotoSansKR-Bold.f064e139058bfd9df2fb.ttf",
-    "static/media/NotoSansKR-Medium.ttf": "/static/media/NotoSansKR-Medium.b9d6e1b3e7a3d63546cc.ttf",
-    "static/media/leftDoubleArrow.svg": "/static/media/leftDoubleArrow.2ef7ffb435170abc49357c57fa153d69.svg",
-    "static/media/rightDoubleArrow.svg": "/static/media/rightDoubleArrow.dc78ed13743a41210e514627ad508f3f.svg",
-    "static/media/leftArrow.svg": "/static/media/leftArrow.43403bd911988981debcc4a514f3571d.svg",
-    "static/media/rightArrow.svg": "/static/media/rightArrow.9c3623a20f2d5b644beba3fa8d043dc7.svg",
-    "static/media/download.svg": "/static/media/download.dbe295ef29d2da7e1acd5f45944d4f32.svg",
-    "static/media/list.svg": "/static/media/list.fff063e94a1d700cf25fb3437d1a019f.svg",
-    "index.html": "/index.html",
-    "static/media/preview.svg": "/static/media/preview.75ca34de8fd437203f0bfc223c4020ce.svg",
-    "main.891eafcf.css.map": "/static/css/main.891eafcf.css.map",
-    "main.8ac14aed.js.map": "/static/js/main.8ac14aed.js.map"
+    "main.css": "/DocumentManagementSystem/static/css/main.f77a5395.css",
+    "main.js": "/DocumentManagementSystem/static/js/main.071982e6.js",
+    "static/media/NotoSansKR-Bold.ttf": "/DocumentManagementSystem/static/media/NotoSansKR-Bold.f064e139058bfd9df2fb.ttf",
+    "static/media/NotoSansKR-Medium.ttf": "/DocumentManagementSystem/static/media/NotoSansKR-Medium.b9d6e1b3e7a3d63546cc.ttf",
+    "static/media/leftDoubleArrow.svg": "/DocumentManagementSystem/static/media/leftDoubleArrow.2ef7ffb435170abc49357c57fa153d69.svg",
+    "static/media/rightDoubleArrow.svg": "/DocumentManagementSystem/static/media/rightDoubleArrow.dc78ed13743a41210e514627ad508f3f.svg",
+    "static/media/leftArrow.svg": "/DocumentManagementSystem/static/media/leftArrow.43403bd911988981debcc4a514f3571d.svg",
+    "static/media/rightArrow.svg": "/DocumentManagementSystem/static/media/rightArrow.9c3623a20f2d5b644beba3fa8d043dc7.svg",
+    "static/media/download.svg": "/DocumentManagementSystem/static/media/download.dbe295ef29d2da7e1acd5f45944d4f32.svg",
+    "index.html": "/DocumentManagementSystem/index.html",
+    "static/media/list.svg": "/DocumentManagementSystem/static/media/list.fff063e94a1d700cf25fb3437d1a019f.svg",
+    "static/media/preview.svg": "/DocumentManagementSystem/static/media/preview.75ca34de8fd437203f0bfc223c4020ce.svg",
+    "main.f77a5395.css.map": "/DocumentManagementSystem/static/css/main.f77a5395.css.map",
+    "main.071982e6.js.map": "/DocumentManagementSystem/static/js/main.071982e6.js.map"
   },
   "entrypoints": [
-    "static/css/main.891eafcf.css",
-    "static/js/main.8ac14aed.js"
+    "static/css/main.f77a5395.css",
+    "static/js/main.071982e6.js"
   ]
 }
